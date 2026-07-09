@@ -1,0 +1,18 @@
+env_id: HalfCheetah-v4
+eval_episodes: 10
+hyperparams:
+  algo_specific:
+    clip_range: 0.25995794073474265
+    gae_lambda: 0.9031977882689265
+    n_steps: 2048
+  batch_size: 64
+  gamma: 0.9923912359391506
+  learning_rate: 0.00010914355584691008
+  policy_kwargs:
+    net_arch:
+    - 128
+    - 128
+log_dir: logs
+model_dir: models
+seed: 0
+total_timesteps: 1000000

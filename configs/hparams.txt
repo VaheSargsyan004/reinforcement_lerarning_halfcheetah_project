@@ -1,0 +1,15 @@
+SAC
+Best hyperparams (raw): {'sac_batch_size': np.int64(0), 'sac_buffer': np.float64(101235.0), 'sac_gamma': np.float64(0.9722459412193533), 'sac_lr': np.float64(0.0016616364172434119), 'sac_net_arch_idx': np.int64(0), 'sac_tau': np.float64(0.05345382820542335)}
+best loss: -9818.394608412027
+
+TD3
+Best hyperparams (raw): {'td3_batch_size': np.int64(2), 'td3_buffer': np.float64(246975.0), 'td3_gamma': np.float64(0.9965008561134212), 'td3_lr': np.float64(0.0019610029136094276), 'td3_net_arch_idx': np.int64(1), 'td3_noise_clip': np.float64(0.1754439874286193), 'td3_policy_delay': np.int64(0), 'td3_policy_noise': np.float64(0.24446878511693132), 'td3_tau': np.float64(0.005617081691283838)}
+best loss: -4633.323655203361
+
+DDPG
+best loss: -5408.731999165879
+Best hyperparams (raw): {'ddpg_batch_size': np.int64(1), 'ddpg_buffer': np.float64(539977.0), 'ddpg_gamma': np.float64(0.971431023349149), 'ddpg_lr': np.float64(0.000766150666262841), 'ddpg_net_arch_idx': np.int64(0), 'ddpg_tau': np.float64(0.003070027573314597)}
+
+PPO
+best loss: -1618.287088181405
+Best hyperparams (raw): {'ppo_clip_range': np.float64(0.25995794073474265), 'ppo_gae_lambda': np.float64(0.9031977882689265), 'ppo_gamma': np.float64(0.9923912359391506), 'ppo_lr': np.float64(0.00010914355584691008), 'ppo_net_arch_idx': np.int64(1), 'ppo_pair_idx': np.int64(1)}

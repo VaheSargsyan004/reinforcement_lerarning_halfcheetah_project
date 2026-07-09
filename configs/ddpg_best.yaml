@@ -1,0 +1,17 @@
+env_id: HalfCheetah-v4
+eval_episodes: 10
+hyperparams:
+  algo_specific:
+    buffer_size: 539977
+    tau: 0.003070027573314597
+  batch_size: 256
+  gamma: 0.971431023349149
+  learning_rate: 0.000766150666262841
+  policy_kwargs:
+    net_arch:
+    - 256
+    - 256
+log_dir: logs
+model_dir: models
+seed: 0
+total_timesteps: 1000000
